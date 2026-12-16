@@ -1,16 +1,6 @@
 {
- "at": "2026-12-16T10:36:39.139Z",
+ "at": "2026-12-16T10:40:40.000Z",
  "events": [
-  {
-   "d": "2026-12-17",
-   "end": "",
-   "g": "jo",
-   "live": "",
-   "name": "≒JOY 4周年コンサート発売記念 オンライン個別サイン会",
-   "place": "2次 12/17 12:00締切",
-   "url": "https://fortunemusic.jp/joy_202702_sign/",
-   "k": "sale"
-  },
   {
    "d": "2026-12-17",
    "end": "",
@@ -19,6 +9,16 @@
    "name": "6th発売記念 個別お話し会 第10次",
    "place": "第10次受付 12/17 12:00まで",
    "url": "https://nearly-equal-joy.jp/news/detail/4229",
+   "k": "sale"
+  },
+  {
+   "d": "2026-12-17",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "≒JOY 4周年コンサート発売記念 オンライン個別サイン会",
+   "place": "2次 12/17 12:00締切",
+   "url": "https://fortunemusic.jp/joy_202702_sign/",
    "k": "sale"
   },
   {
@@ -66,9 +66,9 @@
    "end": "",
    "g": "jo",
    "live": "",
-   "name": "≒JOY 4周年コンサート発売記念 オンライン個別サイン会",
-   "place": "3次 12/24 12:00締切",
-   "url": "https://fortunemusic.jp/joy_202702_sign/",
+   "name": "6th発売記念 個別お話し会 第11次",
+   "place": "第11次受付 12/24 12:00まで",
+   "url": "https://nearly-equal-joy.jp/news/detail/4229",
    "k": "sale"
   },
   {
@@ -76,9 +76,9 @@
    "end": "",
    "g": "jo",
    "live": "",
-   "name": "6th発売記念 個別お話し会 第11次",
-   "place": "第11次受付 12/24 12:00まで",
-   "url": "https://nearly-equal-joy.jp/news/detail/4229",
+   "name": "≒JOY 4周年コンサート発売記念 オンライン個別サイン会",
+   "place": "3次 12/24 12:00締切",
+   "url": "https://fortunemusic.jp/joy_202702_sign/",
    "k": "sale"
   },
   {
@@ -135,7 +135,7 @@
    "d": "2026-12-30",
    "end": "",
    "g": "jo",
-   "live": "",
+   "live": "CDJ 26/27",
    "name": "COUNTDOWN JAPAN 26/27",
    "place": "",
    "url": "https://nearly-equal-joy.jp/schedule/detail/4080",
@@ -155,7 +155,7 @@
    "d": "2026-12-31",
    "end": "",
    "g": "jo",
-   "live": "",
+   "live": "ももいろ歌合戦",
    "name": "第10回 ももいろ歌合戦",
    "place": "",
    "url": "https://nearly-equal-joy.jp/schedule/detail/4195",
@@ -205,7 +205,7 @@
    "d": "2027-01-14",
    "end": "",
    "g": "eq",
-   "live": "",
+   "live": "生誕祭",
    "name": "佐々木舞香・髙松瞳 生誕祭",
    "place": "FC限定 都内某所 17:00/20:00",
    "url": "https://equal-love.jp/news/detail/12514",
@@ -375,7 +375,7 @@
    "d": "2027-03-07",
    "end": "",
    "g": "jo",
-   "live": "",
+   "live": "IDOL RUNWAY COLLECTION",
    "name": "IDOL RUNWAY COLLECTION 2027 S/S",
    "place": "国立代々木競技場第一体育館 12:00開演",
    "url": "https://nearly-equal-joy.jp/schedule/detail/4234",
@@ -435,11 +435,11 @@
    "d": "2027-04-18",
    "end": "",
    "g": "ne",
-   "live": "",
+   "live": "Spring Party",
    "name": "13th発売記念 ≠MEスプリングパーティー",
    "place": "品川インターシティホール",
    "url": "https://not-equal-me.jp/news/detail/8399",
-   "k": "meet"
+   "k": "event"
   },
   {
    "d": "2027-04-24",
