@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T10:29:29.360Z",
+ "at": "2026-12-16T10:36:39.139Z",
  "events": [
   {
    "d": "2026-12-17",
@@ -190,6 +190,16 @@
    "place": "幕張メッセ 11:00開始",
    "url": "https://not-equal-me.jp/schedule/detail/8026",
    "k": "meet"
+  },
+  {
+   "d": "2027-01-12",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "二十歳のつどい 2027",
+   "place": "FC限定 都内某所 16:30開演",
+   "url": "https://nearly-equal-joy.jp/news/detail/4223",
+   "k": "event"
   },
   {
    "d": "2027-01-14",
