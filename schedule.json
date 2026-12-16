@@ -1,16 +1,6 @@
 {
- "at": "2026-12-16T11:11:12.409Z",
+ "at": "2026-12-16T11:17:14.525Z",
  "events": [
-  {
-   "d": "2026-12-17",
-   "end": "",
-   "g": "jo",
-   "live": "",
-   "name": "6th発売記念 個別お話し会 第10次",
-   "place": "第10次受付 12/17 12:00まで",
-   "url": "https://nearly-equal-joy.jp/news/detail/4229",
-   "k": "sale"
-  },
   {
    "d": "2026-12-17",
    "end": "",
@@ -19,6 +9,16 @@
    "name": "≒JOY 4周年コンサート発売記念 オンライン個別サイン会",
    "place": "2次 12/17 12:00締切",
    "url": "https://fortunemusic.jp/joy_202702_sign/",
+   "k": "sale"
+  },
+  {
+   "d": "2026-12-17",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "6th発売記念 個別お話し会 第10次",
+   "place": "第10次受付 12/17 12:00まで",
+   "url": "https://nearly-equal-joy.jp/news/detail/4229",
    "k": "sale"
   },
   {
@@ -62,6 +62,16 @@
    "k": "tv"
   },
   {
+   "d": "2026-12-22",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "二十歳のつどい 2027 FC抽選 当落発表",
+   "place": "17:00頃",
+   "url": "https://nearly-equal-joy.jp/news/detail/4223",
+   "k": "event"
+  },
+  {
    "d": "2026-12-23",
    "end": "",
    "g": "eq",
@@ -72,13 +82,13 @@
    "k": "release"
   },
   {
-   "d": "2026-12-23",
+   "d": "2026-12-24",
    "end": "",
-   "g": "ne",
+   "g": "jo",
    "live": "",
-   "name": "ノイミー盤ニックネーム登録締切",
-   "place": "23:59まで",
-   "url": "https://not-equal-me.jp/news/detail/8434",
+   "name": "≒JOY 4周年コンサート発売記念 オンライン個別サイン会",
+   "place": "3次 12/24 12:00締切",
+   "url": "https://fortunemusic.jp/joy_202702_sign/",
    "k": "sale"
   },
   {
@@ -89,16 +99,6 @@
    "name": "6th発売記念 個別お話し会 第11次",
    "place": "第11次受付 12/24 12:00まで",
    "url": "https://nearly-equal-joy.jp/news/detail/4229",
-   "k": "sale"
-  },
-  {
-   "d": "2026-12-24",
-   "end": "",
-   "g": "jo",
-   "live": "",
-   "name": "≒JOY 4周年コンサート発売記念 オンライン個別サイン会",
-   "place": "3次 12/24 12:00締切",
-   "url": "https://fortunemusic.jp/joy_202702_sign/",
    "k": "sale"
   },
   {
