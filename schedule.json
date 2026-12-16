@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T10:25:19.219Z",
+ "at": "2026-12-16T10:29:29.360Z",
  "events": [
   {
    "d": "2026-12-17",
@@ -9,6 +9,16 @@
    "name": "≒JOY 4周年コンサート発売記念 オンライン個別サイン会",
    "place": "2次 12/17 12:00締切",
    "url": "https://fortunemusic.jp/joy_202702_sign/",
+   "k": "sale"
+  },
+  {
+   "d": "2026-12-17",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "6th発売記念 個別お話し会 第10次",
+   "place": "第10次受付 12/17 12:00まで",
+   "url": "https://nearly-equal-joy.jp/news/detail/4229",
    "k": "sale"
   },
   {
@@ -36,20 +46,20 @@
    "end": "",
    "g": "eq",
    "live": "",
-   "name": "＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」映像商品",
+   "name": "＝LOVE STADIUM LIVE 映像商品発売",
    "place": "発売日",
    "url": "https://equal-love.jp/schedule/detail/12282",
    "k": "release"
   },
   {
-   "d": "2026-12-24",
+   "d": "2026-12-23",
    "end": "",
    "g": "ne",
-   "live": "TOYOTA ARENA",
-   "name": "≠ME GRAND CONCERT",
-   "place": "TOYOTA ARENA TOKYO",
-   "url": "https://not-equal-me.jp/schedule/detail/8030",
-   "k": "event"
+   "live": "",
+   "name": "ノイミー盤ニックネーム登録締切",
+   "place": "23:59まで",
+   "url": "https://not-equal-me.jp/news/detail/8434",
+   "k": "sale"
   },
   {
    "d": "2026-12-24",
@@ -62,13 +72,23 @@
    "k": "sale"
   },
   {
-   "d": "2026-12-25",
+   "d": "2026-12-24",
    "end": "",
    "g": "jo",
+   "live": "",
+   "name": "6th発売記念 個別お話し会 第11次",
+   "place": "第11次受付 12/24 12:00まで",
+   "url": "https://nearly-equal-joy.jp/news/detail/4229",
+   "k": "sale"
+  },
+  {
+   "d": "2026-12-24",
+   "end": "",
+   "g": "ne",
    "live": "TOYOTA ARENA",
-   "name": "≒JOY 全国ツアー2026「この夏 全部 全部 僕にください」",
+   "name": "≠ME GRAND CONCERT",
    "place": "TOYOTA ARENA TOKYO",
-   "url": "https://nearly-equal-joy.jp/schedule/detail/3823",
+   "url": "https://not-equal-me.jp/schedule/detail/8030",
    "k": "event"
   },
   {
@@ -80,6 +100,16 @@
    "place": "テレビ朝日系",
    "url": "https://equal-love.jp/schedule/detail/12503",
    "k": "tv"
+  },
+  {
+   "d": "2026-12-25",
+   "end": "",
+   "g": "jo",
+   "live": "TOYOTA ARENA",
+   "name": "≒JOY 全国ツアー2026「この夏 全部 全部 僕にください」",
+   "place": "TOYOTA ARENA TOKYO",
+   "url": "https://nearly-equal-joy.jp/schedule/detail/3823",
+   "k": "event"
   },
   {
    "d": "2026-12-28",
@@ -130,6 +160,306 @@
    "place": "",
    "url": "https://nearly-equal-joy.jp/schedule/detail/4195",
    "k": "event"
+  },
+  {
+   "d": "2027-01-07",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "6th発売記念 個別お話し会 第12次",
+   "place": "第12次受付 1/7 12:00まで",
+   "url": "https://nearly-equal-joy.jp/news/detail/4229",
+   "k": "sale"
+  },
+  {
+   "d": "2027-01-11",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "6th発売記念 個別お話し会",
+   "place": "幕張メッセ 11:00開始",
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4232",
+   "k": "meet"
+  },
+  {
+   "d": "2027-01-11",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "7th ANNIV.映像盤 撮影会&サイン会",
+   "place": "幕張メッセ 11:00開始",
+   "url": "https://not-equal-me.jp/schedule/detail/8026",
+   "k": "meet"
+  },
+  {
+   "d": "2027-01-14",
+   "end": "",
+   "g": "eq",
+   "live": "",
+   "name": "佐々木舞香・髙松瞳 生誕祭",
+   "place": "FC限定 都内某所 17:00/20:00",
+   "url": "https://equal-love.jp/news/detail/12514",
+   "k": "event"
+  },
+  {
+   "d": "2027-01-14",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "4周年コンサート発売記念 オンライン個別サイン会",
+   "place": "オンライン 17:30開始",
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4191",
+   "k": "meet"
+  },
+  {
+   "d": "2027-01-19",
+   "end": "2027-01-20",
+   "g": "eq",
+   "live": "東京ドーム",
+   "name": "DOME LIVE 東京ドーム",
+   "place": "東京ドーム 18:00開演",
+   "url": "https://equal-love.jp/schedule/detail/11617",
+   "k": "event"
+  },
+  {
+   "d": "2027-01-24",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "6th発売記念 オンライン個別お話し会",
+   "place": "オンライン 11:00開始",
+   "url": "https://nearly-equal-joy.jp/schedule/detail/3980",
+   "k": "meet"
+  },
+  {
+   "d": "2027-01-25",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "4周年コンサート発売記念 オンライン個別サイン会",
+   "place": "オンライン 17:30開始",
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4192",
+   "k": "meet"
+  },
+  {
+   "d": "2027-01-26",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "IKONOIJOY Puzzle No.1決定戦 本戦",
+   "place": "都内某所",
+   "url": "https://nearly-equal-joy.jp/news/detail/4198",
+   "k": "event"
+  },
+  {
+   "d": "2027-02-03",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "13th「君の青に成る」発売",
+   "place": "発売日",
+   "url": "https://not-equal-me.jp/schedule/detail/8395",
+   "k": "release"
+  },
+  {
+   "d": "2027-02-03",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "13th発売記念 オンライン個別お話し会",
+   "place": "オンライン 17:00開始",
+   "url": "https://not-equal-me.jp/news/detail/8399",
+   "k": "meet"
+  },
+  {
+   "d": "2027-02-07",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "6th発売記念 個別お話し会",
+   "place": "パシフィコ横浜 11:00開始",
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4230",
+   "k": "meet"
+  },
+  {
+   "d": "2027-02-08",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "4周年コンサート発売記念 オンライン個別サイン会",
+   "place": "オンライン 17:30開始",
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4193",
+   "k": "meet"
+  },
+  {
+   "d": "2027-02-14",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "6th発売記念 ツーショット撮影会",
+   "place": "パシフィコ横浜 11:00開始",
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4231",
+   "k": "meet"
+  },
+  {
+   "d": "2027-02-14",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "13th発売記念 個別お話し会・撮影会",
+   "place": "パシフィコ横浜",
+   "url": "https://not-equal-me.jp/news/detail/8399",
+   "k": "meet"
+  },
+  {
+   "d": "2027-02-17",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "4周年コンサート 映像商品発売",
+   "place": "発売日",
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4197",
+   "k": "release"
+  },
+  {
+   "d": "2027-02-20",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "6th発売記念 オンライン個別お話し会",
+   "place": "オンライン 11:00開始",
+   "url": "https://nearly-equal-joy.jp/schedule/detail/3981",
+   "k": "meet"
+  },
+  {
+   "d": "2027-02-21",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "13th発売記念 個別お話し会・撮影会",
+   "place": "幕張メッセ",
+   "url": "https://not-equal-me.jp/news/detail/8399",
+   "k": "meet"
+  },
+  {
+   "d": "2027-02-24",
+   "end": "2027-02-25",
+   "g": "eq",
+   "live": "バンテリンドーム",
+   "name": "DOME LIVE 名古屋ドーム",
+   "place": "バンテリンドーム ナゴヤ 18:00開演",
+   "url": "https://equal-love.jp/schedule/detail/12276",
+   "k": "event"
+  },
+  {
+   "d": "2027-02-28",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "13th発売記念 オンライン個別お話し会・2ショット",
+   "place": "オンライン",
+   "url": "https://not-equal-me.jp/news/detail/8399",
+   "k": "meet"
+  },
+  {
+   "d": "2027-03-07",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "IDOL RUNWAY COLLECTION 2027 S/S",
+   "place": "国立代々木競技場第一体育館 12:00開演",
+   "url": "https://nearly-equal-joy.jp/schedule/detail/4234",
+   "k": "event"
+  },
+  {
+   "d": "2027-03-07",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "13th発売記念 個別お話し会・撮影会",
+   "place": "幕張メッセ",
+   "url": "https://not-equal-me.jp/news/detail/8399",
+   "k": "meet"
+  },
+  {
+   "d": "2027-03-21",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "13th発売記念 オンライン個別お話し会・2ショット",
+   "place": "オンライン",
+   "url": "https://not-equal-me.jp/news/detail/8399",
+   "k": "meet"
+  },
+  {
+   "d": "2027-03-22",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "13th発売記念 個別お話し会・撮影会",
+   "place": "幕張メッセ",
+   "url": "https://not-equal-me.jp/news/detail/8399",
+   "k": "meet"
+  },
+  {
+   "d": "2027-03-27",
+   "end": "",
+   "g": "eq ne jo",
+   "live": "",
+   "name": "CDTVライブ！ライブ！春の大感謝祭2027",
+   "place": "Kアリーナ横浜 18:00開演",
+   "url": "https://equal-love.jp/schedule/detail/12553",
+   "k": "tv"
+  },
+  {
+   "d": "2027-04-17",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "13th発売記念 個別お話し会・撮影会",
+   "place": "東京ビッグサイト",
+   "url": "https://not-equal-me.jp/news/detail/8399",
+   "k": "meet"
+  },
+  {
+   "d": "2027-04-18",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "13th発売記念 ≠MEスプリングパーティー",
+   "place": "品川インターシティホール",
+   "url": "https://not-equal-me.jp/news/detail/8399",
+   "k": "meet"
+  },
+  {
+   "d": "2027-04-24",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "13th発売記念 オンライン個別お話し会・2ショット",
+   "place": "オンライン",
+   "url": "https://not-equal-me.jp/news/detail/8399",
+   "k": "meet"
+  },
+  {
+   "d": "2027-05-16",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "13th発売記念 オンライン個別お話し会・2ショット",
+   "place": "オンライン",
+   "url": "https://not-equal-me.jp/news/detail/8399",
+   "k": "meet"
+  },
+  {
+   "d": "2027-05-30",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "13th発売記念 オンライン個別お話し会・2ショット",
+   "place": "オンライン",
+   "url": "https://not-equal-me.jp/news/detail/8399",
+   "k": "meet"
   }
  ]
 }
