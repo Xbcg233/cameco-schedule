@@ -1,6 +1,16 @@
 {
- "at": "2026-12-16T11:37:21.138Z",
+ "at": "2026-12-16T11:45:18.665Z",
  "events": [
+  {
+   "d": "2026-12-17",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "6th発売記念 個別お話し会 第10次",
+   "place": "第10次受付 12/17 12:00まで",
+   "url": "https://nearly-equal-joy.jp/news/detail/4229",
+   "k": "sale"
+  },
   {
    "d": "2026-12-17",
    "end": "",
@@ -12,14 +22,24 @@
    "k": "sale"
   },
   {
-   "d": "2026-12-17",
+   "d": "2026-12-18",
    "end": "",
-   "g": "jo",
+   "g": "eq",
    "live": "",
-   "name": "6th発売記念 個別お話し会 第10次",
-   "place": "第10次受付 12/17 12:00まで",
-   "url": "https://nearly-equal-joy.jp/news/detail/4229",
-   "k": "sale"
+   "name": "名古屋ドーム FC先行 当落発表",
+   "place": "17:00頃",
+   "url": "https://equal-love.jp/news/detail/12515",
+   "k": "event"
+  },
+  {
+   "d": "2026-12-19",
+   "end": "",
+   "g": "eq",
+   "live": "",
+   "name": "東京ドーム 特殊席等FC 当落発表",
+   "place": "17:00頃",
+   "url": "https://equal-love.jp/news/detail/12517",
+   "k": "event"
   },
   {
    "d": "2026-12-20",
@@ -64,6 +84,16 @@
   {
    "d": "2026-12-22",
    "end": "",
+   "g": "eq",
+   "live": "",
+   "name": "名古屋ドーム FC先行 入金締切",
+   "place": "23:00まで",
+   "url": "https://equal-love.jp/news/detail/12515",
+   "k": "event"
+  },
+  {
+   "d": "2026-12-22",
+   "end": "",
    "g": "jo",
    "live": "",
    "name": "二十歳のつどい 2027 FC抽選 当落発表",
@@ -86,9 +116,9 @@
    "end": "",
    "g": "jo",
    "live": "",
-   "name": "≒JOY 4周年コンサート発売記念 オンライン個別サイン会",
-   "place": "3次 12/24 12:00締切",
-   "url": "https://fortunemusic.jp/joy_202702_sign/",
+   "name": "6th発売記念 個別お話し会 第11次",
+   "place": "第11次受付 12/24 12:00まで",
+   "url": "https://nearly-equal-joy.jp/news/detail/4229",
    "k": "sale"
   },
   {
@@ -96,9 +126,9 @@
    "end": "",
    "g": "jo",
    "live": "",
-   "name": "6th発売記念 個別お話し会 第11次",
-   "place": "第11次受付 12/24 12:00まで",
-   "url": "https://nearly-equal-joy.jp/news/detail/4229",
+   "name": "≒JOY 4周年コンサート発売記念 オンライン個別サイン会",
+   "place": "3次 12/24 12:00締切",
+   "url": "https://fortunemusic.jp/joy_202702_sign/",
    "k": "sale"
   },
   {
@@ -142,6 +172,16 @@
    "k": "tv"
   },
   {
+   "d": "2026-12-29",
+   "end": "",
+   "g": "eq",
+   "live": "",
+   "name": "1月生誕祭 FC先行 当落発表",
+   "place": "15:00頃",
+   "url": "https://equal-love.jp/news/detail/12514",
+   "k": "event"
+  },
+  {
    "d": "2026-12-30",
    "end": "",
    "g": "eq ne",
@@ -179,6 +219,16 @@
    "name": "第10回 ももいろ歌合戦",
    "place": "",
    "url": "https://nearly-equal-joy.jp/schedule/detail/4195",
+   "k": "event"
+  },
+  {
+   "d": "2027-01-03",
+   "end": "",
+   "g": "eq",
+   "live": "",
+   "name": "1月生誕祭 FC先行 入金締切",
+   "place": "23:00まで",
+   "url": "https://equal-love.jp/news/detail/12514",
    "k": "event"
   },
   {
@@ -232,6 +282,16 @@
    "k": "event"
   },
   {
+   "d": "2027-01-13",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "IKONOIJOY Puzzle決定戦 当落発表",
+   "place": "15:00頃",
+   "url": "https://nearly-equal-joy.jp/news/detail/4199",
+   "k": "event"
+  },
+  {
    "d": "2027-01-14",
    "end": "",
    "g": "eq",
@@ -250,6 +310,16 @@
    "place": "オンライン 17:30開始",
    "url": "https://nearly-equal-joy.jp/schedule/detail/4191",
    "k": "meet"
+  },
+  {
+   "d": "2027-01-17",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "IKONOIJOY Puzzle決定戦 入金締切",
+   "place": "23:00まで",
+   "url": "https://nearly-equal-joy.jp/news/detail/4199",
+   "k": "event"
   },
   {
    "d": "2027-01-19",
