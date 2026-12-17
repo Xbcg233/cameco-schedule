@@ -1,26 +1,6 @@
 {
- "at": "2026-12-17T10:32:16.738Z",
+ "at": "2026-12-17T15:09:35.127Z",
  "events": [
-  {
-   "d": "2026-12-17",
-   "end": "",
-   "g": "jo",
-   "live": "",
-   "name": "≒JOY 4周年コンサート発売記念 オンライン個別サイン会",
-   "place": "2次 12/17 12:00締切",
-   "url": "https://fortunemusic.jp/joy_202702_sign/",
-   "k": "sale"
-  },
-  {
-   "d": "2026-12-17",
-   "end": "",
-   "g": "jo",
-   "live": "",
-   "name": "6th発売記念 個別お話し会 第10次",
-   "place": "第10次受付 12/17 12:00まで",
-   "url": "https://nearly-equal-joy.jp/news/detail/4229",
-   "k": "sale"
-  },
   {
    "d": "2026-12-17",
    "end": "2026-12-24",
@@ -136,9 +116,9 @@
    "end": "",
    "g": "jo",
    "live": "",
-   "name": "≒JOY 4周年コンサート発売記念 オンライン個別サイン会",
-   "place": "3次 12/24 12:00締切",
-   "url": "https://fortunemusic.jp/joy_202702_sign/",
+   "name": "6th発売記念 個別お話し会 第11次",
+   "place": "第11次受付 12/24 12:00まで",
+   "url": "https://nearly-equal-joy.jp/news/detail/4229",
    "k": "sale"
   },
   {
@@ -146,9 +126,9 @@
    "end": "",
    "g": "jo",
    "live": "",
-   "name": "6th発売記念 個別お話し会 第11次",
-   "place": "第11次受付 12/24 12:00まで",
-   "url": "https://nearly-equal-joy.jp/news/detail/4229",
+   "name": "≒JOY 4周年コンサート発売記念 オンライン個別サイン会",
+   "place": "3次 12/24 12:00締切",
+   "url": "https://fortunemusic.jp/joy_202702_sign/",
    "k": "sale"
   },
   {
