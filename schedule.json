@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T15:09:35.127Z",
+ "at": "2026-12-17T18:50:45.521Z",
  "events": [
   {
    "d": "2026-12-17",
@@ -20,6 +20,16 @@
    "place": "12/23 11:59まで",
    "url": "https://trade.tixplus.jp/artists/tour/15776",
    "k": "event"
+  },
+  {
+   "d": "2026-12-18",
+   "end": "",
+   "g": "eq",
+   "live": "",
+   "name": "『恋、はじめました。』コンサート音源配信",
+   "place": "0:00〜配信",
+   "url": "https://equal-love.jp/news/detail/12566",
+   "k": "release"
   },
   {
    "d": "2026-12-18",
@@ -116,9 +126,9 @@
    "end": "",
    "g": "jo",
    "live": "",
-   "name": "6th発売記念 個別お話し会 第11次",
-   "place": "第11次受付 12/24 12:00まで",
-   "url": "https://nearly-equal-joy.jp/news/detail/4229",
+   "name": "≒JOY 4周年コンサート発売記念 オンライン個別サイン会",
+   "place": "3次 12/24 12:00締切",
+   "url": "https://fortunemusic.jp/joy_202702_sign/",
    "k": "sale"
   },
   {
@@ -126,9 +136,9 @@
    "end": "",
    "g": "jo",
    "live": "",
-   "name": "≒JOY 4周年コンサート発売記念 オンライン個別サイン会",
-   "place": "3次 12/24 12:00締切",
-   "url": "https://fortunemusic.jp/joy_202702_sign/",
+   "name": "6th発売記念 個別お話し会 第11次",
+   "place": "第11次受付 12/24 12:00まで",
+   "url": "https://nearly-equal-joy.jp/news/detail/4229",
    "k": "sale"
   },
   {
