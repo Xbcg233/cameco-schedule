@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T18:50:45.521Z",
+ "at": "2026-12-18T15:10:14.483Z",
  "events": [
   {
    "d": "2026-12-17",
@@ -19,26 +19,6 @@
    "name": "GRAND CONCERT トレード",
    "place": "12/23 11:59まで",
    "url": "https://trade.tixplus.jp/artists/tour/15776",
-   "k": "event"
-  },
-  {
-   "d": "2026-12-18",
-   "end": "",
-   "g": "eq",
-   "live": "",
-   "name": "『恋、はじめました。』コンサート音源配信",
-   "place": "0:00〜配信",
-   "url": "https://equal-love.jp/news/detail/12566",
-   "k": "release"
-  },
-  {
-   "d": "2026-12-18",
-   "end": "",
-   "g": "eq",
-   "live": "",
-   "name": "名古屋ドーム FC先行 当落発表",
-   "place": "17:00頃",
-   "url": "https://equal-love.jp/news/detail/12515",
    "k": "event"
   },
   {
@@ -244,6 +224,16 @@
   {
    "d": "2027-01-03",
    "end": "",
+   "g": "eq",
+   "live": "",
+   "name": "名古屋ドーム 一般先行 締切",
+   "place": "23:59まで",
+   "url": "https://equal-love.jp/news/detail/12568",
+   "k": "event"
+  },
+  {
+   "d": "2027-01-03",
+   "end": "",
    "g": "jo",
    "live": "",
    "name": "IKONOIJOY Puzzle決定戦 本戦 抽選 締切",
@@ -322,6 +312,16 @@
    "k": "meet"
   },
   {
+   "d": "2027-01-16",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "13th発売記念 リリイベ 広島",
+   "place": "広島駅南口地下広場 13:00/16:00",
+   "url": "https://not-equal-me.jp/news/detail/8444",
+   "k": "meet"
+  },
+  {
    "d": "2027-01-17",
    "end": "",
    "g": "jo",
@@ -340,6 +340,16 @@
    "place": "東京ドーム 18:00開演",
    "url": "https://equal-love.jp/schedule/detail/11617",
    "k": "event"
+  },
+  {
+   "d": "2027-01-23",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "13th発売記念 リリイベ 仙台",
+   "place": "イオンモール仙台上杉",
+   "url": "https://not-equal-me.jp/news/detail/8444",
+   "k": "meet"
   },
   {
    "d": "2027-01-24",
@@ -372,6 +382,26 @@
    "k": "event"
   },
   {
+   "d": "2027-01-30",
+   "end": "",
+   "g": "ne",
+   "live": "13thリリイベ",
+   "name": "13th発売記念 スペシャルリリイベ幕張",
+   "place": "イオンモール幕張新都心 14:00〜",
+   "url": "https://not-equal-me.jp/news/detail/8448",
+   "k": "event"
+  },
+  {
+   "d": "2027-01-31",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "13th発売記念 リリイベ 名古屋",
+   "place": "東別院テラスホール",
+   "url": "https://not-equal-me.jp/news/detail/8444",
+   "k": "meet"
+  },
+  {
    "d": "2027-02-03",
    "end": "",
    "g": "ne",
@@ -392,6 +422,16 @@
    "k": "meet"
   },
   {
+   "d": "2027-02-06",
+   "end": "",
+   "g": "ne",
+   "live": "13thリリイベ",
+   "name": "13th発売記念 スペシャルリリイベ大阪",
+   "place": "セブンパーク天美 14:00〜",
+   "url": "https://not-equal-me.jp/news/detail/8448",
+   "k": "event"
+  },
+  {
    "d": "2027-02-07",
    "end": "",
    "g": "jo",
@@ -400,6 +440,16 @@
    "place": "パシフィコ横浜 11:00開始",
    "url": "https://nearly-equal-joy.jp/schedule/detail/4230",
    "k": "meet"
+  },
+  {
+   "d": "2027-02-07",
+   "end": "",
+   "g": "ne",
+   "live": "13thリリイベ",
+   "name": "13th発売記念 スペシャルリリイベ福岡",
+   "place": "ららぽーと福岡 14:00〜",
+   "url": "https://not-equal-me.jp/news/detail/8448",
+   "k": "event"
   },
   {
    "d": "2027-02-08",
