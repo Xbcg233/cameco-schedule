@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T15:10:14.483Z",
+ "at": "2026-12-19T15:10:13.131Z",
  "events": [
   {
    "d": "2026-12-17",
@@ -19,16 +19,6 @@
    "name": "GRAND CONCERT トレード",
    "place": "12/23 11:59まで",
    "url": "https://trade.tixplus.jp/artists/tour/15776",
-   "k": "event"
-  },
-  {
-   "d": "2026-12-19",
-   "end": "",
-   "g": "eq",
-   "live": "",
-   "name": "東京ドーム 特殊席等FC 当落発表",
-   "place": "17:00頃",
-   "url": "https://equal-love.jp/news/detail/12517",
    "k": "event"
   },
   {
