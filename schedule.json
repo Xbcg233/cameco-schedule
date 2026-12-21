@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T15:09:50.367Z",
+ "at": "2026-12-21T15:09:18.719Z",
  "events": [
   {
    "d": "2026-12-17",
@@ -20,26 +20,6 @@
    "place": "12/23 11:59まで",
    "url": "https://trade.tixplus.jp/artists/tour/15776",
    "k": "event"
-  },
-  {
-   "d": "2026-12-21",
-   "end": "",
-   "g": "eq",
-   "live": "",
-   "name": "1月生誕祭 FC先行 締切",
-   "place": "23:59まで",
-   "url": "https://equal-love.jp/news/detail/12514",
-   "k": "event"
-  },
-  {
-   "d": "2026-12-21",
-   "end": "",
-   "g": "eq ne",
-   "live": "",
-   "name": "CDTVライブ！ライブ！クリスマス年間ランキングFes.",
-   "place": "TBS系",
-   "url": "https://equal-love.jp/schedule/detail/12555",
-   "k": "tv"
   },
   {
    "d": "2026-12-22",
@@ -169,6 +149,16 @@
    "name": "第77回NHK紅白歌合戦",
    "place": "NHK",
    "url": "https://equal-love.jp/schedule/detail/12409",
+   "k": "tv"
+  },
+  {
+   "d": "2026-12-31",
+   "end": "",
+   "g": "eq ne jo",
+   "live": "",
+   "name": "CDTV 年越しカウントダウンFes.",
+   "place": "TBS系",
+   "url": "https://equal-love.jp/schedule/detail/12578",
    "k": "tv"
   },
   {
