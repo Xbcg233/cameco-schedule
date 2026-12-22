@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T15:09:18.719Z",
+ "at": "2026-12-22T15:09:48.349Z",
  "events": [
   {
    "d": "2026-12-17",
@@ -22,26 +22,6 @@
    "k": "event"
   },
   {
-   "d": "2026-12-22",
-   "end": "",
-   "g": "eq",
-   "live": "",
-   "name": "名古屋ドーム FC先行 入金締切",
-   "place": "23:00まで",
-   "url": "https://equal-love.jp/news/detail/12515",
-   "k": "event"
-  },
-  {
-   "d": "2026-12-22",
-   "end": "",
-   "g": "jo",
-   "live": "",
-   "name": "二十歳のつどい 2027 FC抽選 当落発表",
-   "place": "17:00頃",
-   "url": "https://nearly-equal-joy.jp/news/detail/4223",
-   "k": "event"
-  },
-  {
    "d": "2026-12-23",
    "end": "",
    "g": "eq",
@@ -59,6 +39,16 @@
    "name": "≒JOY 4周年コンサート発売記念 オンライン個別サイン会",
    "place": "3次 12/24 12:00締切",
    "url": "https://fortunemusic.jp/joy_202702_sign/",
+   "k": "sale"
+  },
+  {
+   "d": "2026-12-24",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "6th発売記念 オンライン個別お話し会 第13次",
+   "place": "第13次受付 12/24 12:00まで",
+   "url": "https://nearly-equal-joy.jp/news/detail/4245",
    "k": "sale"
   },
   {
@@ -206,6 +196,16 @@
    "end": "",
    "g": "jo",
    "live": "",
+   "name": "6th発売記念 オンライン個別お話し会 第14次",
+   "place": "第14次受付 1/7 12:00まで",
+   "url": "https://nearly-equal-joy.jp/news/detail/4245",
+   "k": "sale"
+  },
+  {
+   "d": "2027-01-07",
+   "end": "",
+   "g": "jo",
+   "live": "",
    "name": "6th発売記念 個別お話し会 第12次",
    "place": "第12次受付 1/7 12:00まで",
    "url": "https://nearly-equal-joy.jp/news/detail/4229",
@@ -224,11 +224,31 @@
   {
    "d": "2027-01-11",
    "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "CHAGU CHAGU ROCK FES 2027 最速先行 締切",
+   "place": "23:59まで",
+   "url": "https://nearly-equal-joy.jp/news/detail/4251",
+   "k": "event"
+  },
+  {
+   "d": "2027-01-11",
+   "end": "",
    "g": "ne",
    "live": "",
    "name": "7th ANNIV.映像盤 撮影会&サイン会",
    "place": "幕張メッセ 11:00開始",
    "url": "https://not-equal-me.jp/schedule/detail/8026",
+   "k": "meet"
+  },
+  {
+   "d": "2027-01-11",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "新メンバー3名 グループお見送り会",
+   "place": "幕張メッセ 14:00/16:00",
+   "url": "https://not-equal-me.jp/news/detail/8442",
    "k": "meet"
   },
   {
@@ -270,6 +290,16 @@
    "place": "オンライン 17:30開始",
    "url": "https://nearly-equal-joy.jp/schedule/detail/4191",
    "k": "meet"
+  },
+  {
+   "d": "2027-01-14",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "6th発売記念 オンライン個別お話し会 第15次",
+   "place": "第15次受付 1/14 12:00まで",
+   "url": "https://nearly-equal-joy.jp/news/detail/4245",
+   "k": "sale"
   },
   {
    "d": "2027-01-16",
@@ -590,6 +620,16 @@
    "place": "オンライン",
    "url": "https://not-equal-me.jp/news/detail/8399",
    "k": "meet"
+  },
+  {
+   "d": "2027-06-12",
+   "end": "2027-06-13",
+   "g": "jo",
+   "live": "CHAGU CHAGU",
+   "name": "CHAGU CHAGU ROCK FESTIVAL 2027",
+   "place": "アピオ岩手 出演日は後日発表",
+   "url": "https://nearly-equal-joy.jp/news/detail/4251",
+   "k": "event"
   }
  ]
 }
