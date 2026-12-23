@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T15:20:13.097Z",
+ "at": "2026-12-23T16:23:34.801Z",
  "events": [
   {
    "d": "2026-12-17",
@@ -40,6 +40,16 @@
    "place": "第11次受付 12/24 12:00まで",
    "url": "https://nearly-equal-joy.jp/news/detail/4229",
    "k": "sale"
+  },
+  {
+   "d": "2026-12-24",
+   "end": "",
+   "g": "ne",
+   "live": "TOYOTA ARENA",
+   "name": "≠ME GRAND CONCERT【中止】",
+   "place": "TOYOTA ARENA TOKYO 開催中止・振替は後日案内",
+   "url": "https://not-equal-me.jp/news/detail/8464",
+   "k": "event"
   },
   {
    "d": "2026-12-25",
