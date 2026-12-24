@@ -1,56 +1,6 @@
 {
- "at": "2026-12-23T16:23:34.801Z",
+ "at": "2026-12-24T15:09:16.967Z",
  "events": [
-  {
-   "d": "2026-12-17",
-   "end": "2026-12-24",
-   "g": "jo",
-   "live": "",
-   "name": "ツアー トレード",
-   "place": "12/24 11:59まで",
-   "url": "https://trade.tixplus.jp/artists/tour/14966",
-   "k": "event"
-  },
-  {
-   "d": "2026-12-24",
-   "end": "",
-   "g": "jo",
-   "live": "",
-   "name": "≒JOY 4周年コンサート発売記念 オンライン個別サイン会",
-   "place": "3次 12/24 12:00締切",
-   "url": "https://fortunemusic.jp/joy_202702_sign/",
-   "k": "sale"
-  },
-  {
-   "d": "2026-12-24",
-   "end": "",
-   "g": "jo",
-   "live": "",
-   "name": "6th発売記念 オンライン個別お話し会 第13次",
-   "place": "第13次受付 12/24 12:00まで",
-   "url": "https://nearly-equal-joy.jp/news/detail/4245",
-   "k": "sale"
-  },
-  {
-   "d": "2026-12-24",
-   "end": "",
-   "g": "jo",
-   "live": "",
-   "name": "6th発売記念 個別お話し会 第11次",
-   "place": "第11次受付 12/24 12:00まで",
-   "url": "https://nearly-equal-joy.jp/news/detail/4229",
-   "k": "sale"
-  },
-  {
-   "d": "2026-12-24",
-   "end": "",
-   "g": "ne",
-   "live": "TOYOTA ARENA",
-   "name": "≠ME GRAND CONCERT【中止】",
-   "place": "TOYOTA ARENA TOKYO 開催中止・振替は後日案内",
-   "url": "https://not-equal-me.jp/news/detail/8464",
-   "k": "event"
-  },
   {
    "d": "2026-12-25",
    "end": "",
