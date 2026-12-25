@@ -1,26 +1,6 @@
 {
- "at": "2026-12-24T15:09:16.967Z",
+ "at": "2026-12-25T15:10:12.385Z",
  "events": [
-  {
-   "d": "2026-12-25",
-   "end": "",
-   "g": "eq",
-   "live": "",
-   "name": "MUSIC STATION SUPER LIVE 2026",
-   "place": "テレビ朝日系",
-   "url": "https://equal-love.jp/schedule/detail/12503",
-   "k": "tv"
-  },
-  {
-   "d": "2026-12-25",
-   "end": "",
-   "g": "jo",
-   "live": "TOYOTA ARENA",
-   "name": "≒JOY 全国ツアー2026「この夏 全部 全部 僕にください」",
-   "place": "TOYOTA ARENA TOKYO",
-   "url": "https://nearly-equal-joy.jp/schedule/detail/3823",
-   "k": "event"
-  },
   {
    "d": "2026-12-28",
    "end": "",
@@ -122,6 +102,16 @@
    "k": "event"
   },
   {
+   "d": "2027-01-04",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "5th ANNIV. FC最速先行 締切",
+   "place": "23:59まで",
+   "url": "https://nearly-equal-joy.jp/news/detail/4259",
+   "k": "event"
+  },
+  {
    "d": "2027-01-07",
    "end": "",
    "g": "jo",
@@ -140,6 +130,16 @@
    "place": "第12次受付 1/7 12:00まで",
    "url": "https://nearly-equal-joy.jp/news/detail/4229",
    "k": "sale"
+  },
+  {
+   "d": "2027-01-08",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "GRAND CONCERT FC先行 受付開始",
+   "place": "17:00〜",
+   "url": "https://not-equal-me.jp/news/detail/8485",
+   "k": "event"
   },
   {
    "d": "2027-01-11",
@@ -192,6 +192,26 @@
    "k": "event"
   },
   {
+   "d": "2027-01-12",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "GRAND CONCERT FC先行 締切",
+   "place": "23:59まで",
+   "url": "https://not-equal-me.jp/news/detail/8485",
+   "k": "event"
+  },
+  {
+   "d": "2027-01-13",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "5th ANNIV. FC最速先行 当落発表",
+   "place": "17:00頃",
+   "url": "https://nearly-equal-joy.jp/news/detail/4259",
+   "k": "event"
+  },
+  {
    "d": "2027-01-13",
    "end": "",
    "g": "jo",
@@ -232,6 +252,16 @@
    "k": "sale"
   },
   {
+   "d": "2027-01-15",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "GRAND CONCERT 一般先行 受付開始",
+   "place": "17:30〜",
+   "url": "https://not-equal-me.jp/news/detail/8485",
+   "k": "event"
+  },
+  {
    "d": "2027-01-16",
    "end": "",
    "g": "ne",
@@ -240,6 +270,16 @@
    "place": "広島駅南口地下広場 13:00/16:00",
    "url": "https://not-equal-me.jp/news/detail/8444",
    "k": "meet"
+  },
+  {
+   "d": "2027-01-17",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "5th ANNIV. FC最速先行 入金締切",
+   "place": "23:59まで",
+   "url": "https://nearly-equal-joy.jp/news/detail/4259",
+   "k": "event"
   },
   {
    "d": "2027-01-17",
@@ -259,6 +299,16 @@
    "name": "DOME LIVE 東京ドーム",
    "place": "東京ドーム 18:00開演",
    "url": "https://equal-love.jp/schedule/detail/11617",
+   "k": "event"
+  },
+  {
+   "d": "2027-01-19",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "GRAND CONCERT 一般先行 締切",
+   "place": "23:59まで",
+   "url": "https://not-equal-me.jp/news/detail/8485",
    "k": "event"
   },
   {
@@ -322,6 +372,16 @@
    "k": "meet"
   },
   {
+   "d": "2027-02-01",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "13th発売記念 オンライン個別お話し会",
+   "place": "オンライン 17:00開始",
+   "url": "https://not-equal-me.jp/news/detail/8485",
+   "k": "meet"
+  },
+  {
    "d": "2027-02-03",
    "end": "",
    "g": "ne",
@@ -335,11 +395,11 @@
    "d": "2027-02-03",
    "end": "",
    "g": "ne",
-   "live": "",
-   "name": "13th発売記念 オンライン個別お話し会",
-   "place": "オンライン 17:00開始",
-   "url": "https://not-equal-me.jp/news/detail/8399",
-   "k": "meet"
+   "live": "Kアリーナ横浜",
+   "name": "GRAND CONCERT 振替公演",
+   "place": "Kアリーナ横浜 18:00開演",
+   "url": "https://not-equal-me.jp/news/detail/8485",
+   "k": "event"
   },
   {
    "d": "2027-02-06",
@@ -455,7 +515,7 @@
    "d": "2027-03-07",
    "end": "",
    "g": "jo",
-   "live": "IDOL RUNWAY COLLECTION",
+   "live": "IDOL RUNWAY",
    "name": "IDOL RUNWAY COLLECTION 2027 S/S",
    "place": "国立代々木競技場第一体育館 12:00開演",
    "url": "https://nearly-equal-joy.jp/schedule/detail/4234",
@@ -500,6 +560,16 @@
    "place": "Kアリーナ横浜 18:00開演",
    "url": "https://equal-love.jp/schedule/detail/12553",
    "k": "tv"
+  },
+  {
+   "d": "2027-04-06",
+   "end": "2027-04-07",
+   "g": "jo",
+   "live": "横浜アリーナ",
+   "name": "5th ANNIVERSARY PREMIUM CONCERT",
+   "place": "横浜アリーナ 18:00開演",
+   "url": "https://nearly-equal-joy.jp/news/detail/4263",
+   "k": "event"
   },
   {
    "d": "2027-04-17",
