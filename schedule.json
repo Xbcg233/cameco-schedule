@@ -1,16 +1,6 @@
 {
- "at": "2026-12-27T15:09:43.252Z",
+ "at": "2026-12-28T15:09:55.000Z",
  "events": [
-  {
-   "d": "2026-12-28",
-   "end": "",
-   "g": "eq",
-   "live": "",
-   "name": "発表！今年イチバン聴いた歌 年間ミュージックアワード2026",
-   "place": "日本テレビ系",
-   "url": "https://equal-love.jp/schedule/detail/12529",
-   "k": "tv"
-  },
   {
    "d": "2026-12-29",
    "end": "",
@@ -40,6 +30,16 @@
    "place": "",
    "url": "https://nearly-equal-joy.jp/schedule/detail/4080",
    "k": "event"
+  },
+  {
+   "d": "2026-12-31",
+   "end": "",
+   "g": "eq",
+   "live": "",
+   "name": "まもなく紅白！今年もすごいぞスペシャル",
+   "place": "NHK総合 17:00〜",
+   "url": "https://equal-love.jp/news/detail/12630",
+   "k": "tv"
   },
   {
    "d": "2026-12-31",
