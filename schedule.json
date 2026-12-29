@@ -1,16 +1,6 @@
 {
- "at": "2026-12-28T15:09:55.000Z",
+ "at": "2026-12-29T15:11:05.152Z",
  "events": [
-  {
-   "d": "2026-12-29",
-   "end": "",
-   "g": "eq",
-   "live": "",
-   "name": "1月生誕祭 FC先行 当落発表",
-   "place": "15:00頃",
-   "url": "https://equal-love.jp/news/detail/12514",
-   "k": "event"
-  },
   {
    "d": "2026-12-30",
    "end": "",
@@ -76,6 +66,16 @@
    "end": "",
    "g": "eq",
    "live": "",
+   "name": "1月生誕祭 2次 締切",
+   "place": "23:59まで",
+   "url": "https://equal-love.jp/news/detail/12579",
+   "k": "event"
+  },
+  {
+   "d": "2027-01-03",
+   "end": "",
+   "g": "eq",
+   "live": "",
    "name": "1月生誕祭 FC先行 入金締切",
    "place": "23:00まで",
    "url": "https://equal-love.jp/news/detail/12514",
@@ -99,6 +99,16 @@
    "name": "IKONOIJOY Puzzle決定戦 本戦 抽選 締切",
    "place": "23:59まで",
    "url": "https://nearly-equal-joy.jp/news/detail/4199",
+   "k": "event"
+  },
+  {
+   "d": "2027-01-03",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "天野・藤沢生誕祭 2次 締切",
+   "place": "23:59まで",
+   "url": "https://nearly-equal-joy.jp/news/detail/4250",
    "k": "event"
   },
   {
@@ -130,6 +140,26 @@
    "place": "第12次受付 1/7 12:00まで",
    "url": "https://nearly-equal-joy.jp/news/detail/4229",
    "k": "sale"
+  },
+  {
+   "d": "2027-01-08",
+   "end": "",
+   "g": "eq",
+   "live": "",
+   "name": "1月生誕祭 2次 当落発表",
+   "place": "15:00頃",
+   "url": "https://equal-love.jp/news/detail/12579",
+   "k": "event"
+  },
+  {
+   "d": "2027-01-08",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "天野・藤沢生誕祭 2次 当落発表",
+   "place": "15:00頃",
+   "url": "https://nearly-equal-joy.jp/news/detail/4250",
+   "k": "event"
   },
   {
    "d": "2027-01-08",
@@ -312,6 +342,46 @@
    "k": "event"
   },
   {
+   "d": "2027-01-21",
+   "end": "",
+   "g": "eq",
+   "live": "",
+   "name": "大場生誕祭 FC先行 締切",
+   "place": "23:59まで",
+   "url": "https://equal-love.jp/news/detail/12597",
+   "k": "event"
+  },
+  {
+   "d": "2027-01-21",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "山田他生誕祭 FC先行 締切",
+   "place": "23:59まで",
+   "url": "https://nearly-equal-joy.jp/news/detail/4264",
+   "k": "event"
+  },
+  {
+   "d": "2027-01-21",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "本田生誕祭 FC先行 締切",
+   "place": "23:59まで",
+   "url": "https://not-equal-me.jp/news/detail/8491",
+   "k": "event"
+  },
+  {
+   "d": "2027-01-22",
+   "end": "",
+   "g": "jo",
+   "live": "天野・藤沢 生誕祭",
+   "name": "天野香乃愛・藤沢莉子 生誕祭",
+   "place": "FC限定 都内某所 15:00/18:00",
+   "url": "https://nearly-equal-joy.jp/news/detail/4250",
+   "k": "event"
+  },
+  {
    "d": "2027-01-23",
    "end": "",
    "g": "ne",
@@ -352,6 +422,36 @@
    "k": "event"
   },
   {
+   "d": "2027-01-28",
+   "end": "",
+   "g": "eq",
+   "live": "",
+   "name": "大場生誕祭 FC先行 当落発表",
+   "place": "15:00頃",
+   "url": "https://equal-love.jp/news/detail/12597",
+   "k": "event"
+  },
+  {
+   "d": "2027-01-28",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "山田他生誕祭 FC先行 当落発表",
+   "place": "15:00頃",
+   "url": "https://nearly-equal-joy.jp/news/detail/4264",
+   "k": "event"
+  },
+  {
+   "d": "2027-01-28",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "本田生誕祭 FC先行 当落発表",
+   "place": "15:00頃",
+   "url": "https://not-equal-me.jp/news/detail/8491",
+   "k": "event"
+  },
+  {
    "d": "2027-01-30",
    "end": "",
    "g": "ne",
@@ -380,6 +480,36 @@
    "place": "オンライン 17:00開始",
    "url": "https://not-equal-me.jp/news/detail/8485",
    "k": "meet"
+  },
+  {
+   "d": "2027-02-02",
+   "end": "",
+   "g": "eq",
+   "live": "",
+   "name": "大場生誕祭 FC先行 入金締切",
+   "place": "23:00まで",
+   "url": "https://equal-love.jp/news/detail/12597",
+   "k": "event"
+  },
+  {
+   "d": "2027-02-02",
+   "end": "",
+   "g": "jo",
+   "live": "",
+   "name": "山田他生誕祭 FC先行 入金締切",
+   "place": "23:00まで",
+   "url": "https://nearly-equal-joy.jp/news/detail/4264",
+   "k": "event"
+  },
+  {
+   "d": "2027-02-02",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "本田生誕祭 FC先行 入金締切",
+   "place": "23:00まで",
+   "url": "https://not-equal-me.jp/news/detail/8491",
+   "k": "event"
   },
   {
    "d": "2027-02-03",
@@ -442,6 +572,26 @@
    "k": "meet"
   },
   {
+   "d": "2027-02-10",
+   "end": "",
+   "g": "eq",
+   "live": "大場花菜 生誕祭",
+   "name": "大場花菜 生誕祭",
+   "place": "FC限定 都内某所 17:00開演",
+   "url": "https://equal-love.jp/news/detail/12597",
+   "k": "event"
+  },
+  {
+   "d": "2027-02-10",
+   "end": "",
+   "g": "ne",
+   "live": "本田珠由記 生誕祭",
+   "name": "本田珠由記 生誕祭",
+   "place": "FC限定 都内某所 20:00開演",
+   "url": "https://not-equal-me.jp/news/detail/8491",
+   "k": "event"
+  },
+  {
    "d": "2027-02-14",
    "end": "",
    "g": "jo",
@@ -470,6 +620,16 @@
    "place": "発売日",
    "url": "https://nearly-equal-joy.jp/schedule/detail/4197",
    "k": "release"
+  },
+  {
+   "d": "2027-02-17",
+   "end": "",
+   "g": "jo",
+   "live": "山田他 生誕祭",
+   "name": "山田杏佳・村山結香・髙橋舞 生誕祭",
+   "place": "FC限定 都内某所 15:00/17:00/20:00",
+   "url": "https://nearly-equal-joy.jp/news/detail/4264",
+   "k": "event"
   },
   {
    "d": "2027-02-20",
