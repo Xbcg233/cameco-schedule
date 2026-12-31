@@ -1,46 +1,6 @@
 {
- "at": "2026-12-30T15:09:48.229Z",
+ "at": "2026-12-31T15:09:58.052Z",
  "events": [
-  {
-   "d": "2026-12-31",
-   "end": "",
-   "g": "eq",
-   "live": "",
-   "name": "まもなく紅白！今年もすごいぞスペシャル",
-   "place": "NHK総合 17:00〜",
-   "url": "https://equal-love.jp/news/detail/12630",
-   "k": "tv"
-  },
-  {
-   "d": "2026-12-31",
-   "end": "",
-   "g": "eq",
-   "live": "",
-   "name": "第77回NHK紅白歌合戦",
-   "place": "NHK",
-   "url": "https://equal-love.jp/schedule/detail/12409",
-   "k": "tv"
-  },
-  {
-   "d": "2026-12-31",
-   "end": "",
-   "g": "eq ne jo",
-   "live": "",
-   "name": "CDTV 年越しカウントダウンFes.",
-   "place": "TBS系",
-   "url": "https://equal-love.jp/schedule/detail/12578",
-   "k": "tv"
-  },
-  {
-   "d": "2026-12-31",
-   "end": "",
-   "g": "jo",
-   "live": "ももいろ歌合戦",
-   "name": "第10回 ももいろ歌合戦",
-   "place": "",
-   "url": "https://nearly-equal-joy.jp/schedule/detail/4195",
-   "k": "event"
-  },
   {
    "d": "2027-01-03",
    "end": "",
@@ -99,6 +59,16 @@
    "name": "5th ANNIV. FC最速先行 締切",
    "place": "23:59まで",
    "url": "https://nearly-equal-joy.jp/news/detail/4259",
+   "k": "event"
+  },
+  {
+   "d": "2027-01-05",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "8周年ツアー 神奈川・大阪 FC先行 締切",
+   "place": "23:59まで",
+   "url": "https://not-equal-me.jp/news/detail/8486",
    "k": "event"
   },
   {
@@ -206,6 +176,16 @@
    "end": "",
    "g": "ne",
    "live": "",
+   "name": "8周年ツアー 神奈川・大阪 FC先行 当落発表",
+   "place": "17:00頃",
+   "url": "https://not-equal-me.jp/news/detail/8486",
+   "k": "event"
+  },
+  {
+   "d": "2027-01-12",
+   "end": "",
+   "g": "ne",
+   "live": "",
    "name": "GRAND CONCERT FC先行 締切",
    "place": "23:59まで",
    "url": "https://not-equal-me.jp/news/detail/8485",
@@ -280,6 +260,16 @@
    "place": "広島駅南口地下広場 13:00/16:00",
    "url": "https://not-equal-me.jp/news/detail/8444",
    "k": "meet"
+  },
+  {
+   "d": "2027-01-16",
+   "end": "",
+   "g": "ne",
+   "live": "",
+   "name": "8周年ツアー 神奈川・大阪 FC先行 入金締切",
+   "place": "23:00まで",
+   "url": "https://not-equal-me.jp/news/detail/8486",
+   "k": "event"
   },
   {
    "d": "2027-01-17",
@@ -565,6 +555,16 @@
    "d": "2027-02-10",
    "end": "",
    "g": "ne",
+   "live": "SENDAI GIGS",
+   "name": "LIVE TOUR 初めまして 仙台",
+   "place": "SENDAI GIGS",
+   "url": "https://not-equal-me.jp/news/detail/8501",
+   "k": "event"
+  },
+  {
+   "d": "2027-02-10",
+   "end": "",
+   "g": "ne",
    "live": "本田珠由記 生誕祭",
    "name": "本田珠由記 生誕祭",
    "place": "FC限定 都内某所 20:00開演",
@@ -632,6 +632,16 @@
    "k": "meet"
   },
   {
+   "d": "2027-02-22",
+   "end": "",
+   "g": "ne",
+   "live": "東京(会場調整中)",
+   "name": "LIVE TOUR 初めまして 東京",
+   "place": "会場調整中",
+   "url": "https://not-equal-me.jp/news/detail/8501",
+   "k": "event"
+  },
+  {
    "d": "2027-02-24",
    "end": "2027-02-25",
    "g": "eq",
@@ -639,6 +649,16 @@
    "name": "DOME LIVE 名古屋ドーム",
    "place": "バンテリンドーム ナゴヤ 18:00開演",
    "url": "https://equal-love.jp/schedule/detail/12276",
+   "k": "event"
+  },
+  {
+   "d": "2027-02-27",
+   "end": "",
+   "g": "ne",
+   "live": "COMTEC PORTBASE",
+   "name": "LIVE TOUR 初めまして 愛知",
+   "place": "COMTEC PORTBASE",
+   "url": "https://not-equal-me.jp/news/detail/8501",
    "k": "event"
   },
   {
@@ -650,6 +670,26 @@
    "place": "オンライン",
    "url": "https://not-equal-me.jp/news/detail/8399",
    "k": "meet"
+  },
+  {
+   "d": "2027-03-02",
+   "end": "",
+   "g": "ne",
+   "live": "Zepp Fukuoka",
+   "name": "LIVE TOUR 初めまして 福岡",
+   "place": "Zepp Fukuoka",
+   "url": "https://not-equal-me.jp/news/detail/8501",
+   "k": "event"
+  },
+  {
+   "d": "2027-03-03",
+   "end": "",
+   "g": "ne",
+   "live": "Zepp Namba",
+   "name": "LIVE TOUR 初めまして 大阪",
+   "place": "Zepp Namba",
+   "url": "https://not-equal-me.jp/news/detail/8501",
+   "k": "event"
   },
   {
    "d": "2027-03-07",
@@ -672,14 +712,14 @@
    "k": "meet"
   },
   {
-   "d": "2027-03-21",
-   "end": "",
+   "d": "2027-03-13",
+   "end": "2027-03-14",
    "g": "ne",
-   "live": "",
-   "name": "13th発売記念 オンライン個別お話し会・2ショット",
-   "place": "オンライン",
-   "url": "https://not-equal-me.jp/news/detail/8399",
-   "k": "meet"
+   "live": "ぴあアリーナMM",
+   "name": "8周年ツアー 神奈川",
+   "place": "ぴあアリーナMM",
+   "url": "https://not-equal-me.jp/news/detail/8502",
+   "k": "event"
   },
   {
    "d": "2027-03-22",
@@ -712,6 +752,16 @@
    "k": "event"
   },
   {
+   "d": "2027-04-10",
+   "end": "2027-04-11",
+   "g": "ne",
+   "live": "大阪城ホール",
+   "name": "8周年ツアー 大阪",
+   "place": "大阪城ホール",
+   "url": "https://not-equal-me.jp/news/detail/8502",
+   "k": "event"
+  },
+  {
    "d": "2027-04-17",
    "end": "",
    "g": "ne",
@@ -732,43 +782,23 @@
    "k": "event"
   },
   {
-   "d": "2027-04-24",
-   "end": "",
+   "d": "2027-04-28",
+   "end": "2027-04-29",
    "g": "ne",
-   "live": "",
-   "name": "13th発売記念 オンライン個別お話し会・2ショット",
-   "place": "オンライン",
-   "url": "https://not-equal-me.jp/news/detail/8399",
-   "k": "meet"
+   "live": "LaLa arena",
+   "name": "8周年ツアー 千葉",
+   "place": "LaLa arena TOKYO-BAY",
+   "url": "https://not-equal-me.jp/news/detail/8502",
+   "k": "event"
   },
   {
-   "d": "2027-05-16",
-   "end": "",
+   "d": "2027-05-08",
+   "end": "2027-05-09",
    "g": "ne",
-   "live": "",
-   "name": "13th発売記念 オンライン個別お話し会・2ショット",
-   "place": "オンライン",
-   "url": "https://not-equal-me.jp/news/detail/8399",
-   "k": "meet"
-  },
-  {
-   "d": "2027-05-30",
-   "end": "",
-   "g": "ne",
-   "live": "",
-   "name": "13th発売記念 オンライン個別お話し会・2ショット",
-   "place": "オンライン",
-   "url": "https://not-equal-me.jp/news/detail/8399",
-   "k": "meet"
-  },
-  {
-   "d": "2027-06-12",
-   "end": "2027-06-13",
-   "g": "jo",
-   "live": "CHAGU CHAGU",
-   "name": "CHAGU CHAGU ROCK FESTIVAL 2027",
-   "place": "アピオ岩手 出演日は後日発表",
-   "url": "https://nearly-equal-joy.jp/news/detail/4251",
+   "live": "Aichi Sky Expo",
+   "name": "8周年ツアー 愛知",
+   "place": "Aichi Sky Expo",
+   "url": "https://not-equal-me.jp/news/detail/8502",
    "k": "event"
   }
  ]
